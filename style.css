@@ -1,0 +1,214 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #d1d5db;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.invoice-container {
+    width: 800px;
+    background: #fff;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+/* Header */
+.header {
+    display: flex;
+    height: 120px;
+}
+
+.brand {
+    flex: 3;
+    background-color: #e5e7eb;
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+}
+  
+
+
+.chiquito {
+    width: 45px;  /* Tamaño pequeño para el cubo */
+    height: auto;
+    display: block;
+}
+
+.company-info p {
+    font-size: 0.75rem;
+    color: #666;
+    letter-spacing: 1px;
+}
+
+.invoice-label {
+    flex: 1.5;
+    background-color: #374151;
+    color: white;
+    padding: 40px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Layout Principal */
+.main-content {
+    display: flex;
+}
+
+.left-panel {
+    flex: 3;
+    padding: 40px;
+}
+
+.right-panel {
+    flex: 1.5;
+    background-color: #374151;
+    color: white;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Paneles Izquierdos */
+.notes-billing {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.notes-billing h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.notes, .bill-to {
+    width: 45%;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.items-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 40px;
+}
+
+.items-table th {
+    text-align: left;
+    background-color: #e5e7eb;
+    padding: 10px;
+    font-size: 13px;
+}
+
+.items-table td {
+    padding: 12px 10px;
+    font-size: 13px;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.terms h3, .payment-method h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.terms p {
+    font-size: 10px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.options {
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.options span { margin-right: 15px; }
+
+.card-details {
+    background-color: #f3f4f6;
+    padding: 10px;
+    font-size: 10px;
+    color: #999;
+}
+
+/* Panel Derecho (Oscuro) */
+.date-info {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.info-group {
+    margin-bottom: 15px;
+}
+
+.info-group span {
+    font-size: 9px;
+    color: #9ca3af;
+}
+
+.info-group p {
+    font-size: 13px;
+}
+
+.qty-total-cols {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.qty-total-cols .head {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.qty-total-cols p {
+    font-size: 13px;
+    margin-bottom: 11px;
+}
+
+.summary {
+    font-size: 12px;
+    margin-top: auto;
+}
+
+.summary-line {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    color: #d1d5db;
+}
+
+.summary hr {
+    border: 0;
+    border-top: 1px solid #4b5563;
+    margin: 10px 0;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.signature-section {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.signature-line {
+    border-top: 2px solid white;
+    margin-bottom: 5px;
+}
+
+.signature-section p {
+    font-size: 12px;
+}
